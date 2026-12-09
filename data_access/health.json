@@ -1,133 +1,131 @@
 {
-  "date": "2026-12-02T05:17:25+00:00",
+  "date": "2026-12-09T05:12:30+00:00",
   "crocodash": {
     "branch": "main",
-    "commit": "b1de4956"
+    "commit": "0a05f21b"
   },
   "validate_checks": [
     {
       "product": "cesm-ww3-jra",
       "method": "get_cesm_ww3_jra_spectra",
       "ok": true,
-      "elapsed_s": 15.32
+      "elapsed_s": 10.44
     },
     {
       "product": "cesm_mom_output",
       "method": "get_mom6_output_data",
       "ok": true,
-      "elapsed_s": 15.32
+      "elapsed_s": 10.63
     },
     {
       "product": "cesm_mom_output",
       "method": "get_mom6_single_variable_data",
-      "ok": false,
-      "elapsed_s": 16.67,
-      "detail": "When encoding chunked arrays of datetime values, both the units and dtype must be prescribed or both must be unprescribed. Prescribing only one or the other is not currently supported. Got a units encoding of days since 0001-01-01 and a dtype encoding of None."
+      "ok": true,
+      "elapsed_s": 10.86
     },
     {
       "product": "cesm_pop_output",
       "method": "get_cesm_single_variable_data",
       "ok": true,
-      "elapsed_s": 33.18
+      "elapsed_s": 25.02
     },
     {
       "product": "cice_restart",
       "method": "get_cice_restart_subset",
       "ok": true,
-      "elapsed_s": 15.32
+      "elapsed_s": 10.6
     },
     {
       "product": "era5_wave_spectra",
       "method": "get_era5_2d_spectra",
       "ok": true,
-      "elapsed_s": 779.0
+      "elapsed_s": 648.68
     },
     {
       "product": "gebco",
       "method": "get_gebco_data_script",
       "ok": true,
-      "elapsed_s": 3.45
+      "elapsed_s": 0.9
     },
     {
       "product": "gebco",
       "method": "get_gebco_data_with_python",
       "ok": false,
-      "elapsed_s": 147.18,
-      "detail": "('Connection broken: IncompleteRead(3631184551 bytes read, 3834833845 more expected)', IncompleteRead(3631184551 bytes read, 3834833845 more expected))"
+      "elapsed_s": 293.51,
+      "detail": "File is not a zip file"
     },
     {
       "product": "glofas",
       "method": "get_global_data_with_python",
       "ok": false,
-      "elapsed_s": 2.23,
+      "elapsed_s": 2.24,
       "detail": "400 Client Error: Bad Request for url: https://ewds.climate.copernicus.eu/api/retrieve/v1/processes/cems-glofas-historical/execution"
     },
     {
       "product": "glofas",
       "method": "get_processed_global_glofas_script_for_cli",
       "ok": true,
-      "elapsed_s": 1.34
+      "elapsed_s": 0.89
     },
     {
       "product": "glorys",
       "method": "get_glorys_data_from_cds_api",
       "ok": true,
-      "elapsed_s": 88.54
+      "elapsed_s": 84.46
     },
     {
       "product": "glorys",
       "method": "get_glorys_data_from_rda",
       "ok": true,
-      "elapsed_s": 17.89
+      "elapsed_s": 13.09
     },
     {
       "product": "glorys",
       "method": "get_glorys_data_script_for_cli",
       "ok": true,
-      "elapsed_s": 4.36
+      "elapsed_s": 0.93
     },
     {
       "product": "reference_ice",
       "method": "get_reference_ice_data",
       "ok": true,
-      "elapsed_s": 4.42
+      "elapsed_s": 1.1
     },
     {
       "product": "reference_ocean",
       "method": "get_reference_ocean_data",
       "ok": true,
-      "elapsed_s": 3.43
+      "elapsed_s": 1.41
     },
     {
       "product": "reference_waves",
       "method": "get_reference_wave_spectra",
       "ok": true,
-      "elapsed_s": 1.7
+      "elapsed_s": 1.42
     },
     {
       "product": "seawifs",
       "method": "get_global_seawifs_script_for_cli",
       "ok": true,
-      "elapsed_s": 1.46
+      "elapsed_s": 0.91
     },
     {
       "product": "seawifs",
       "method": "get_processed_global_seawifs_script_for_cli",
       "ok": true,
-      "elapsed_s": 1.36
+      "elapsed_s": 0.94
     },
     {
       "product": "srtm",
       "method": "get_srtm_data_script",
       "ok": true,
-      "elapsed_s": 1.45
+      "elapsed_s": 0.95
     },
     {
       "product": "srtm",
       "method": "get_srtm_data_with_python",
-      "ok": false,
-      "elapsed_s": 900.84,
-      "detail": "timed out after 900 s"
+      "ok": true,
+      "elapsed_s": 646.86
     }
   ]
 }
