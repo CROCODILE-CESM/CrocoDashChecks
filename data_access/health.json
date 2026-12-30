@@ -1,131 +1,132 @@
 {
-  "date": "2026-12-23T05:13:46+00:00",
+  "date": "2026-12-30T05:17:06+00:00",
   "crocodash": {
     "branch": "main",
-    "commit": "f71ab70a"
+    "commit": "5a93e05b"
   },
   "validate_checks": [
     {
       "product": "cesm-ww3-jra",
       "method": "get_cesm_ww3_jra_spectra",
       "ok": true,
-      "elapsed_s": 7.22
+      "elapsed_s": 9.16
     },
     {
       "product": "cesm_mom_output",
       "method": "get_mom6_output_data",
       "ok": true,
-      "elapsed_s": 6.77
+      "elapsed_s": 8.59
     },
     {
       "product": "cesm_mom_output",
       "method": "get_mom6_single_variable_data",
       "ok": true,
-      "elapsed_s": 7.03
+      "elapsed_s": 8.77
     },
     {
       "product": "cesm_pop_output",
       "method": "get_cesm_single_variable_data",
       "ok": true,
-      "elapsed_s": 21.56
+      "elapsed_s": 23.81
     },
     {
       "product": "cice_restart",
       "method": "get_cice_restart_subset",
       "ok": true,
-      "elapsed_s": 6.65
+      "elapsed_s": 8.45
     },
     {
       "product": "era5_wave_spectra",
       "method": "get_era5_2d_spectra",
       "ok": true,
-      "elapsed_s": 653.33
+      "elapsed_s": 780.71
     },
     {
       "product": "gebco",
       "method": "get_gebco_data_script",
       "ok": true,
-      "elapsed_s": 3.89
+      "elapsed_s": 6.08
     },
     {
       "product": "gebco",
       "method": "get_gebco_data_with_python",
       "ok": false,
-      "elapsed_s": 299.1,
+      "elapsed_s": 319.65,
       "detail": "File is not a zip file"
     },
     {
       "product": "glofas",
       "method": "get_global_data_with_python",
       "ok": false,
-      "elapsed_s": 4.19,
+      "elapsed_s": 3.91,
       "detail": "400 Client Error: Bad Request for url: https://ewds.climate.copernicus.eu/api/retrieve/v1/processes/cems-glofas-historical/execution"
     },
     {
       "product": "glofas",
       "method": "get_processed_global_glofas_script_for_cli",
       "ok": true,
-      "elapsed_s": 2.26
+      "elapsed_s": 2.59
     },
     {
       "product": "glorys",
       "method": "get_glorys_data_from_cds_api",
       "ok": true,
-      "elapsed_s": 88.05
+      "elapsed_s": 82.55
     },
     {
       "product": "glorys",
       "method": "get_glorys_data_from_rda",
       "ok": true,
-      "elapsed_s": 13.29
+      "elapsed_s": 15.13
     },
     {
       "product": "glorys",
       "method": "get_glorys_data_script_for_cli",
       "ok": true,
-      "elapsed_s": 2.19
+      "elapsed_s": 2.29
     },
     {
       "product": "reference_ice",
       "method": "get_reference_ice_data",
       "ok": true,
-      "elapsed_s": 2.46
+      "elapsed_s": 3.13
     },
     {
       "product": "reference_ocean",
       "method": "get_reference_ocean_data",
       "ok": true,
-      "elapsed_s": 2.29
+      "elapsed_s": 2.46
     },
     {
       "product": "reference_waves",
       "method": "get_reference_wave_spectra",
       "ok": true,
-      "elapsed_s": 2.43
+      "elapsed_s": 2.55
     },
     {
       "product": "seawifs",
       "method": "get_global_seawifs_script_for_cli",
       "ok": true,
-      "elapsed_s": 2.37
+      "elapsed_s": 2.33
     },
     {
       "product": "seawifs",
       "method": "get_processed_global_seawifs_script_for_cli",
       "ok": true,
-      "elapsed_s": 2.22
+      "elapsed_s": 2.3
     },
     {
       "product": "srtm",
       "method": "get_srtm_data_script",
       "ok": true,
-      "elapsed_s": 2.05
+      "elapsed_s": 2.42
     },
     {
       "product": "srtm",
       "method": "get_srtm_data_with_python",
-      "ok": true,
-      "elapsed_s": 708.89
+      "ok": false,
+      "elapsed_s": 900.6,
+      "detail": "timed out after 900 s"
     }
   ]
 }
