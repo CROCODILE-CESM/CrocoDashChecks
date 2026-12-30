@@ -1,12 +1,12 @@
 {
- "date": "2026-12-23T06:40:49+00:00",
+ "date": "2026-12-30T06:56:50+00:00",
  "cesm": {
   "branch": "crocodash",
   "commit": "be2f47c"
  },
  "crocodash": {
   "branch": "main",
-  "commit": "f71ab70a"
+  "commit": "5a93e05b"
  },
  "tests": [
   {
